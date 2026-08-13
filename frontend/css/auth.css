@@ -1,0 +1,54 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-bg-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(500px circle at 20% 20%, rgba(59, 130, 246, 0.16), transparent 60%),
+    radial-gradient(500px circle at 80% 80%, rgba(34, 211, 238, 0.14), transparent 60%);
+  z-index: 0;
+}
+
+.auth-container {
+  position: relative;
+  z-index: 1;
+}
+
+.auth-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.auth-card {
+  border-radius: var(--radius-lg);
+}
+
+.input-group-glass .input-group-text {
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-border);
+  border-right: none;
+  color: var(--text-muted);
+}
+
+.input-group-glass .form-control {
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-border);
+  border-left: none;
+  color: var(--text-primary);
+}
+.input-group-glass .form-control:focus {
+  background: var(--glass-bg-strong);
+  color: var(--text-primary);
+  box-shadow: none;
+  border-color: var(--accent);
+}
+.input-group-glass .form-control::placeholder {
+  color: var(--text-faint);
+}

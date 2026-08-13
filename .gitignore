@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.db
+
+# Env files
+.env
+
+# Uploads
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+
+# Editor / OS
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
